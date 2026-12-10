@@ -149,9 +149,9 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 
 .brand { display: flex; align-items: center; gap: 14px; }
-.brand-logo { display: block; height: 46px; width: auto; }
-.footer .brand-logo { height: 50px; }
-@media (max-width: 560px) { .brand-logo { height: 38px; } }
+.brand-logo { display: block; height: 42px; width: auto; }
+.footer .brand-logo { height: 44px; }
+@media (max-width: 560px) { .brand-logo { height: 32px; } }
 .brand-mark {
   display: grid;
   place-items: center;

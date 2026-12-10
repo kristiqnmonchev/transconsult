@@ -22,7 +22,7 @@
     ".gate::after{content:'';position:absolute;width:560px;height:560px;border-radius:50%;background:#1d3a66;filter:blur(110px);opacity:.55;top:-220px;right:-160px;pointer-events:none}" +
     ".gate-box{position:relative;z-index:1;width:min(420px,100%);background:#fff;border-radius:0;border-top:3px solid #a9864f;padding:44px 32px 34px;text-align:center;box-shadow:0 40px 90px -30px rgba(0,0,0,.6);animation:gin .8s cubic-bezier(.2,.8,.2,1) both}" +
     "@keyframes gin{from{opacity:0;transform:translateY(30px) scale(.97)}}" +
-    ".gate-logo{width:230px;max-width:100%;height:auto;margin:0 auto 22px;display:block}" +
+    ".gate-logo{width:270px;max-width:100%;height:auto;margin:0 auto 22px;display:block}" +
     ".gate small{display:block;font:600 .7rem 'IBM Plex Sans',system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#a9864f;margin-bottom:8px}" +
     ".gate h1{margin:0 0 8px;font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:1.8rem;color:#0a1b33;letter-spacing:-.01em;line-height:1.1}" +
     ".gate p{margin:0 0 26px;color:#4a5568;font-size:.95rem;line-height:1.5}" +
