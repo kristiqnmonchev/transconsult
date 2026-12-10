@@ -22,7 +22,7 @@
     ".gate::after{content:'';position:absolute;width:560px;height:560px;border-radius:50%;background:#1d3a66;filter:blur(110px);opacity:.55;top:-220px;right:-160px;pointer-events:none}" +
     ".gate-box{position:relative;z-index:1;width:min(420px,100%);background:#fff;border-radius:0;border-top:3px solid #a9864f;padding:44px 32px 34px;text-align:center;box-shadow:0 40px 90px -30px rgba(0,0,0,.6);animation:gin .8s cubic-bezier(.2,.8,.2,1) both}" +
     "@keyframes gin{from{opacity:0;transform:translateY(30px) scale(.97)}}" +
-    ".gate-logo{width:64px;height:64px;margin:0 auto 18px;display:block}" +
+    ".gate-logo{width:230px;max-width:100%;height:auto;margin:0 auto 22px;display:block}" +
     ".gate small{display:block;font:600 .7rem 'IBM Plex Sans',system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#a9864f;margin-bottom:8px}" +
     ".gate h1{margin:0 0 8px;font-family:'Source Serif 4',Georgia,serif;font-weight:600;font-size:1.8rem;color:#0a1b33;letter-spacing:-.01em;line-height:1.1}" +
     ".gate p{margin:0 0 26px;color:#4a5568;font-size:.95rem;line-height:1.5}" +
@@ -44,9 +44,9 @@
     g.setAttribute("aria-labelledby", "gate-title");
     g.innerHTML =
       '<form class="gate-box" autocomplete="off">' +
-      '<svg class="gate-logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" fill="#0a1b33"/><rect y="58" width="64" height="6" fill="#a9864f"/><text x="32" y="45" text-anchor="middle" font-family="Georgia,serif" font-size="40" font-weight="700" fill="#fff">T</text></svg>' +
+      '<img class="gate-logo" src="assets/img/logo.webp" alt="Транс Консулт">' +
       "<small>Преглед · достъп с код</small>" +
-      '<h1 id="gate-title">Transconsult</h1>' +
+      '<h1 id="gate-title" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Транс Консулт</h1>' +
       "<p>Сайтът е в процес на разработка.<br>Въведете код за достъп.</p>" +
       '<div class="gate-pins">' +
       [0, 1, 2, 3].map(function (i) {
