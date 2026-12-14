@@ -7,18 +7,18 @@
   --ink: #2a2d45;
   --slate: #575b78;
   --mute: #8a8ea8;
-  --line: #e9e5dc;
-  --paper: #fbf7f0;
-  --brass: #ff7a59;
-  --brass-light: #ffb39e;
+  --line: #e1e4ec;
+  --paper: #f5f6f8;
+  --brass: #4352a0;
+  --brass-light: #aab3e6;
   --serif: "Rubik", "Helvetica Neue", Arial, sans-serif;
   --sans: "Nunito Sans", "Helvetica Neue", Arial, sans-serif;
   --blue: #4352a0;
   --lav: #eef0fb;
   --lav-2: #f3f4fc;
-  --sun: #ffd166;
-  --coral-ink: #c2452a;
-  --coral-tint: #ffe9e2;
+  --sun: #dde1f5;
+  --coral-ink: #4352a0;
+  --coral-tint: #e6e9f8;
   --shadow: 0 18px 40px -24px rgba(35, 38, 74, 0.4);
 }
 
@@ -56,8 +56,10 @@
 .v-casual .btn:hover { transform: translateY(-2px); }
 .v-casual .btn-primary { background: var(--blue); }
 .v-casual .btn-primary:hover { background: var(--navy-2); }
-.v-casual .btn-brass { background: var(--brass); color: var(--navy); }
-.v-casual .btn-brass:hover { background: #ff6843; }
+.v-casual .btn-brass { background: var(--navy); color: var(--white); }
+.v-casual .btn-brass:hover { background: var(--navy-2); }
+.v-casual .cta .btn-brass { background: var(--white); color: var(--navy); }
+.v-casual .cta .btn-brass:hover { background: var(--lav); }
 .v-casual .btn-ghost { border-color: rgba(35, 38, 74, 0.22); background: var(--white); color: var(--navy); }
 .v-casual .btn-ghost:hover { border-color: var(--navy); background: var(--white); color: var(--navy); }
 .v-casual .btn-outline { border-width: 2px; border-color: var(--blue); color: var(--blue); }
@@ -69,7 +71,7 @@
   letter-spacing: 0;
   text-transform: none;
   color: var(--blue);
-  border-bottom: 2px solid var(--sun);
+  border-bottom: 2px solid var(--brass-light);
 }
 
 /* ---------- Горна лента и хедър ---------- */
@@ -285,8 +287,8 @@
   width: 46px;
   height: 46px;
   border-radius: 50%;
-  background: var(--sun);
-  color: var(--navy);
+  background: var(--blue);
+  color: var(--white);
   font-size: 16px;
 }
 .v-casual .step h3 { margin-top: 18px; font-size: 18.5px; }
@@ -311,7 +313,7 @@
 }
 .v-casual .service .h3 { font-size: 26px; }
 .v-casual .service-list li:nth-child(n) { padding: 9px 0 9px 30px; border: 0; }
-.v-casual .service-list li::before { top: 15px; width: 14px; height: 14px; border-radius: 50%; background: var(--sun); }
+.v-casual .service-list li::before { top: 18px; width: 9px; height: 9px; border-radius: 50%; background: var(--blue); }
 
 /* Таблица */
 .v-casual .table { border: 0; border-collapse: separate; border-spacing: 0; border-radius: 22px; overflow: hidden; }
@@ -359,8 +361,8 @@
 /* ---------- Технологии ---------- */
 .v-casual .kpis { gap: 16px; border-top: 0; background: none; }
 .v-casual .kpi:nth-child(n) { padding: 30px 28px; border: 0; border-radius: 26px; background: var(--blue); color: var(--white); }
-.v-casual .kpi:nth-child(2) { background: var(--brass); color: var(--navy); }
-.v-casual .kpi:nth-child(3) { background: var(--sun); color: var(--navy); }
+.v-casual .kpi:nth-child(2) { background: var(--navy-2); }
+.v-casual .kpi:nth-child(3) { background: var(--white); color: var(--navy); box-shadow: inset 0 0 0 1.5px var(--line); }
 .v-casual .kpi:nth-child(4) { background: var(--navy); }
 .v-casual .kpi-num { font-size: 44px; }
 .v-casual .kpi-num small { letter-spacing: 0; text-transform: none; color: inherit; opacity: 0.85; }
@@ -376,7 +378,7 @@
 
 /* ---------- Футър ---------- */
 .v-casual .footer { border-radius: 44px 44px 0 0; }
-.v-casual .footer h4 { font-family: var(--serif); font-size: 15.5px; letter-spacing: 0; text-transform: none; color: var(--sun); }
+.v-casual .footer h4 { font-family: var(--serif); font-size: 15.5px; letter-spacing: 0; text-transform: none; color: var(--brass-light); }
 
 /* ---------- Адаптивност ---------- */
 @media (max-width: 1040px) {

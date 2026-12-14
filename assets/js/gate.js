@@ -131,12 +131,12 @@
     ".t-corp .d2{left:18px;top:92px;width:74px;height:22px;background:#a9864f}" +
     ".t-corp .e{left:100px;top:92px;width:74px;height:22px;border:1px solid rgba(255,255,255,.5)}" +
     ".t-corp .f{left:0;right:0;bottom:0;height:16px;background:rgba(255,255,255,.1);border-top:1px solid rgba(255,255,255,.2)}" +
-    ".t-cas{background:#fbf7f0}" +
-    ".t-cas .a{left:18px;top:22px;width:70px;height:14px;border-radius:99px;background:#ffe9e2}" +
+    ".t-cas{background:#f5f6f8}" +
+    ".t-cas .a{left:18px;top:22px;width:70px;height:14px;border-radius:99px;background:#dde1f5}" +
     ".t-cas .b{left:18px;top:46px;width:48%;height:13px;border-radius:6px;background:#23264a}" +
     ".t-cas .c{left:18px;top:66px;width:36%;height:13px;border-radius:6px;background:#23264a}" +
-    ".t-cas .d2{left:18px;top:96px;width:78px;height:24px;border-radius:99px;background:#ff7a59}" +
-    ".t-cas .e{right:-10px;top:-14px;width:84px;height:84px;border-radius:50%;background:#ffd166}" +
+    ".t-cas .d2{left:18px;top:96px;width:78px;height:24px;border-radius:99px;background:#23264a}" +
+    ".t-cas .e{right:-10px;top:-14px;width:84px;height:84px;border-radius:50%;background:#dde1f5}" +
     ".t-cas .f{right:20px;top:30px;width:30%;height:96px;border-radius:50px 14px 14px 14px;background:#4352a0}" +
     "@media(max-width:600px){.gate-opts{grid-template-columns:1fr}.gate-thumb{height:120px}}" +
     /* бутон за смяна на варианта */
@@ -168,7 +168,7 @@
       "<p>Съдържанието е едно и също. Разликата е в тона и оформлението.</p>" +
       '<div class="gate-opts">' +
       opt("corporate", "t-corp", "Корпоративен", "Официален и строг: тъмносиньо, серифни заглавия, прави ъгли.") +
-      opt("casual", "t-cas", "Свободен", "По-топъл и разговорен: светли цветове, заоблени форми, по-кратки текстове.") +
+      opt("casual", "t-cas", "Свободен", "По-разговорен тон: светъл фон, синьото от логото, заоблени форми.") +
       "</div>" +
       "</div>"
     );
